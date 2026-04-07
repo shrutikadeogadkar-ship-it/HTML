@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>VR Mall</title>
+
+<style>
+
+body
+{
+    background:#D3D3D3;
+    font-family:Arial, sans-serif;
+    margin:0;
+    text-align:center;
+}
+
+
+header
+{
+    background:#2c3e50;
+    color:white;
+    padding:15px;
+}
+
+
+nav
+{
+    background:#34495e;
+    padding:10px;
+}
+
+nav a
+{
+    color:white;
+    text-decoration:none;
+    padding:8px 15px;
+    margin:5px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+nav a:hover
+{
+    background:#e67e22;
+}
+
+
+.page
+{
+    display:none;
+    padding:20px;
+}
+
+.active
+{
+    display:block;
+}
+
+img
+{
+    border-radius:10px;
+}
+
+ul,ol
+{
+    display:inline-block;
+    text-align:left;
+}
+
+table
+{
+    margin:auto;
+    border-collapse:collapse;
+    background:white;
+}
+
+th
+{
+    background:#2c3e50;
+    color:white;
+}
+
+th,td
+{
+    padding:10px;
+    border:1px solid black;
+}
+
+tr:hover
+{
+    background:#f2f2f2;
+}
+
+
+footer
+{
+    background:#2c3e50;
+    color:white;
+    padding:10px;
+    margin-top:20px;
+}
+
+</style>
+
+<script>
+function showPage(pageId)
+{
+    let pages = document.getElementsByClassName("page");
+
+    for(let i=0;i<pages.length;i++)
+    {
+        pages[i].classList.remove("active");
+    }
+
+    document.getElementById(pageId).classList.add("active");
+}
+</script>
+
+</head>
+
+<body>
+
+<header>
+<h1>VR Mall</h1>
+<h3>Shop • Eat • Enjoy</h3>
+</header>
+
+<!-- Tabs -->
+<nav>
+<a onclick="showPage('home')">Home</a>
+<a onclick="showPage('about')">About</a>
+<a onclick="showPage('shops')">Shops</a>
+<a onclick="showPage('food')">Food Court</a>
+<a onclick="showPage('contact')">Contact</a>
+</nav>
+
+<!-- HOME -->
+<div id="home" class="page active">
+<h2>Home</h2>
+<p>
+Welcome to VR Mall – the best shopping and entertainment destination.
+Enjoy shopping, dining, and fun activities under one roof.
+</p>
+
+<img src="https://vrnagpur.com/assets/img/about_images_2.jpg"
+width="500" height="300">
+</div>
+
+<!-- ABOUT -->
+<div id="about" class="page">
+<h2>About VR Mall</h2>
+<p>
+VR Mall is a modern shopping complex with top brands,
+multiplex cinemas, food courts, and gaming zones.
+</p>
+
+<ul>
+<li>Located in City Center</li>
+<li>500+ Stores</li>
+<li>Parking Facility</li>
+<li>24/7 Security</li>
+</ul>
+</div>
+
+<!-- SHOPS -->
+<div id="shops" class="page">
+<h2>Our Shops</h2>
+
+<ol>
+<li>Clothing Stores</li>
+<li>Electronics Stores</li>
+<li>Footwear Shops</li>
+<li>Book Stores</li>
+<li>Cosmetics Stores</li>
+</ol>
+
+<table>
+<tr>
+<th>Shop Name</th>
+<th>Category</th>
+<th>Floor</th>
+</tr>
+
+<tr>
+<td>Trendy Wear</td>
+<td>Clothing</td>
+<td>1st Floor</td>
+</tr>
+
+<tr>
+<td>Smart Tech</td>
+<td>Electronics</td>
+<td>2nd Floor</td>
+</tr>
+
+<tr>
+<td>FootStyle</td>
+<td>Footwear</td>
+<td>Ground Floor</td>
+</tr>
+</table>
+</div>
+
+<!-- FOOD -->
+<div id="food" class="page">
+<h2>Food Court</h2>
+
+<p>Enjoy delicious food from various cuisines.</p>
+
+<ul>
+<li>Indian Food</li>
+<li>Chinese Food</li>
+<li>Fast Food</li>
+<li>Desserts</li>
+<li>Beverages</li>
+</ul>
+
+<table>
+<tr>
+<th>Restaurant</th>
+<th>Specialty</th>
+<th>Price Range</th>
+</tr>
+
+<tr>
+<td>Spice Hub</td>
+<td>Indian</td>
+<td>₹200 - ₹500</td>
+</tr>
+
+<tr>
+<td>Noodle House</td>
+<td>Chinese</td>
+<td>₹150 - ₹400</td>
+</tr>
+
+<tr>
+<td>Burger Town</td>
+<td>Fast Food</td>
+<td>₹100 - ₹300</td>
+</tr>
+</table>
+</div>
+
+<!-- CONTACT -->
+<div id="contact" class="page">
+<h2>Contact Us</h2>
+
+<p><b>Address:</b> VR Mall, Main Road, City Center</p>
+<p><b>Email:</b> vrmall@gmail.com</p>
+<p><b>Phone:</b> 9876543210</p>
+
+<a href="https://www.google.com" target="_blank">
+Visit Our Location
+</a>
+</div>
+
+<footer>
+<p>&copy; 2026 VR Mall | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
